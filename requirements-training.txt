@@ -1,7 +1,7 @@
 # Full Offline Model Training, RL, and Plot Export Dependencies
 # For local or GPU training pipelines: pip install -r requirements-training.txt
 -r requirements.txt
-pandas>=2.0.0
+pandas>=2.3.3
 scipy>=1.10.0
 scikit-learn>=1.3.0
 xgboost>=2.0.0
